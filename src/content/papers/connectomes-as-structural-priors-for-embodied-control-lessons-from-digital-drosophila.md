@@ -1,5 +1,5 @@
 ---
-title: Connectomes as Structural Priors for Embodied Control: Lessons from Digital Drosophila
+title: 'Connectomes as Structural Priors for Embodied Control: Lessons from Digital Drosophila'
 summary: >-
   This narrative review asks how the growing Drosophila connectome resources
   can inform embodied controllers and robotics. Its central point is that a
