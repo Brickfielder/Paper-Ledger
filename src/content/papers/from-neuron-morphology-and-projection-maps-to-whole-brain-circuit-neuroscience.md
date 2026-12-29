@@ -26,7 +26,7 @@ doi: 10.1038/s41586-026-11366-x
 year: 2026
 journal: Nature
 theme: Brain & Neuroscience
-sourceContext: abstract
+sourceContext: abstract-only
 capturedAt: '2026-12-29T00:00:00+00:00'
 draft: false
 ---
