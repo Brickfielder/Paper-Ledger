@@ -1,20 +1,22 @@
 ---
 title: 'From neuron morphology and projection maps to whole-brain circuit neuroscience'
 summary: >-
-  This Perspective traces the progression from sparse neuronal labelling to
-  integrated molecular, morphological and whole-brain projection maps. It
-  discusses how BICCN datasets combine tracing, transcriptomic atlases and
-  more than 100,000 single-neuron reconstructions to refine regional boundaries
-  and reveal selective patterns of long-range projections in mice.
+  This Perspective traces brain mapping from sparse staining through regional
+  tracer injections to molecular atlases and whole-brain single-neuron
+  reconstructions. The authors argue that regional projection matrices hide
+  how individual axons branch to different combinations of targets. They
+  illustrate how cell types and reconstructed axons reveal subnetworks and
+  refine anatomical boundaries, and propose relative entropy to quantify
+  projection selectivity.
 whyItMatters: >-
-  Linking individual neuron shapes and identities to regional maps helps explain
-  how diverse cellular architectures contribute to whole-brain organization.
-  The authors identify future milestones in synaptic mapping, peripheral
-  circuits, lifespan and sex differences, and other species.
+  The framework connects cellular diversity with brain-wide organization.
+  It suggests how to study higher-order projection patterns and test circuit
+  hypotheses alongside electrophysiology and behaviour.
 limitations: >-
-  This is a Perspective, not a new controlled experiment. The available abstract
-  does not establish functional synaptic connections or direct applicability to
-  humans. The summary is based on the abstract.
+  This is a Perspective synthesizing prior work. Projection anatomy alone
+  cannot establish functional effects. Dense synaptic mapping and simultaneous
+  molecular profiling remain difficult; mouse findings cannot automatically
+  be generalized to humans. Proposed benefits for AI are prospective.
 authors:
   - Partha P. Mitra
   - Hong-Wei Dong
@@ -26,24 +28,26 @@ doi: 10.1038/s41586-026-11366-x
 year: 2026
 journal: Nature
 theme: Brain & Neuroscience
-sourceContext: abstract-only
+sourceContext: fulltext
 capturedAt: '2026-12-29T00:00:00+00:00'
 draft: false
 ---
 ## Summary
-The authors place recent mouse circuit mapping in the history of neuroanatomy. They argue that combining tracer injections, cell-type atlases and reconstructed axons and dendrites reveals subnetwork organization and selective projection patterns that regional averages can obscure.
+The authors describe successive approaches to mapping the nervous system, emphasizing strategies that retain whole-brain coverage while increasing resolution. BICCN combines tracer injections, molecular cell atlases and single-neuron reconstructions in a shared coordinate framework. A regional connection can conceal distinct populations whose axons branch to different combinations of targets.
+
+The Perspective uses the mouse presubiculum as an example: five projection types innervate different subsets of more than 30 target regions. The authors use Kullback–Leibler divergence to compare each type’s target distribution with the aggregate tracer pattern. This captures selectivity that a regional connectivity matrix can miss. They discuss moving toward hypergraph representations of multi-target projections.
 
 ## Why This Matters
-The approach connects cellular diversity with large-scale circuit architecture and suggests priorities for future mapping.
+These maps can help formulate hypotheses about how distributed circuits integrate information. The authors also consider whether biological circuit principles could inform AI architecture; this is a future research direction rather than a demonstrated improvement.
 
 ## Caveats and Limitations
-This is a Perspective based on a body of work. The available abstract does not demonstrate a complete synaptic map or establish human generalizability.
+The article is a synthesis, not a new controlled experiment. Whole-mouse synaptic reconstruction, joint molecular and morphological profiling, peripheral circuits, sex and individual variation, lifespan changes and comparisons across species remain open challenges. Structural maps need functional validation.
 
 ## Key Takeaways
-- Cell identity and morphology add detail to regional projection maps.
-- Synaptic resolution, peripheral circuits and variation across the lifespan remain future goals.
-- This Perspective accompanies the separate article on neuronal circuit architecture of mouse brains.
+- Regional averages can obscure distinct single-axon branching patterns.
+- Relative entropy can quantify how selective a projection type is relative to aggregate outputs.
+- Whole-brain mapping and focused functional experiments can inform one another.
 
 ## Source
-- [Nature](https://www.nature.com/articles/s41586-026-11366-x)
-- [PubMed](https://pubmed.ncbi.nlm.nih.gov/43199641/)
+- [Nature full text](https://www.nature.com/articles/s41586-026-11366-x)
+- [DOI](https://doi.org/10.1038/s41586-026-11366-x)
